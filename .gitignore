@@ -1,0 +1,19 @@
+# 忽略临时文件
+*.tmp
+*.log
+*.db
+*.bak
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略 IDE 文件
+.vscode/
+.idea/
+
+# 忽略 node_modules（如果有）
+node_modules/
+
+# 忽略大型二进制文件（如图片、视频）
+# 模特搭配图/  # 如果需要推送图片，请注释掉这一行
